@@ -2,11 +2,11 @@ _**This class will hold a nodes in the graph, implements node_data.**_
 
 _Parameters:_
 ***
-* **key **- The ID of the node.
-* **location **- The location of the code.
-* **weight** - the weight between 2 given nodes.
-* **tag **- Integer useful for algorithems.
-* **info **- a matadata String useful for algorithems.
+* **key**- The ID of the node.
+* **location**- The location of the code.
+* **weight** - holdes the weight of the node.
+* **tag**- Integer useful for algorithems.
+* **info**- a matadata String useful for algorithems.
 
 _Constructors:_
 ***
