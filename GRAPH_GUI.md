@@ -1,5 +1,5 @@
-_This class is a graphical user interface of a graph based on JFrame._
-_This class extends JFrame._
+**_This class is a graphical user interface of a graph based on JFrame._**
+**_This class extends JFrame._**
 
 _Parameters:_
 ***
